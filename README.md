@@ -6,7 +6,9 @@ The main purpose is booting mainline U-Boot without touching the flash.
 ## Run
   - Obtain tloader (stage1.bin) / openloader and tboot (stage2.bin) / mainline U-Boot for your device
   - Disassemble the device and find USB download pad (often labeled as 'BOOT' or grid of 14 pads on ZTE MF920U)
-  - `sudo -E cargo r --release -- -1 stage1.bin -2 stage2.bin` (untested on the Windows!)
+  - `sudo -E cargo r --release -- -1 stage1.bin -2 stage2.bin`
+  - or
+  - `win_loader.exe -1 stage1.bin -2 stage2.bin`
   - Short pad and GND or 2 top pads for MF920U (from the non-USB side) and connect the device
 
 `dump.ts` Frida script can be used to view protocol communication on the Windows with vendor-specific device unbrick app.
